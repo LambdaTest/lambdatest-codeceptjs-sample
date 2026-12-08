@@ -19,11 +19,11 @@
   },
   "homepage": "https://github.com/LambdaTest/lambdatest-codeceptjs-sample#readme",
   "dependencies": {
-    "codeceptjs": "^3.7.5",
-    "selenium-webdriver": "^4.38.0",
+    "codeceptjs": "^4.2.9",
+    "selenium-webdriver": "^4.54.0",
     "webdriverio": "^9.20.0"
   },
   "devDependencies": {
-    "codeceptjs-lambdatest-service": "^1.0.4"
+    "codeceptjs-lambdatest-service": "^1.0.5"
   }
 }
